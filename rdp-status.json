@@ -1,25 +1,25 @@
 {
-  "active": false,
-  "hostname": "rdpfree-29",
+  "active": true,
+  "hostname": "rdpfree-30",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Native Windows",
   "hardware": {
     "cpu_threads": 4,
-    "disk_free_gb": 76.9,
-    "ram_gb": 16.0
+    "ram_gb": 16.0,
+    "disk_free_gb": 76.9
   },
   "rdp_port": 3389,
   "rdp_user": "xyadmin",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-11-27T16:12:29Z",
-  "expires_at": "2026-11-27T22:07:29Z",
+  "started_at": "2026-11-29T12:57:56Z",
+  "expires_at": "2026-11-29T18:52:56Z",
   "duration_menit": 355,
-  "run_id": "46031539513",
+  "run_id": "46264938570",
   "run_attempt": "1",
-  "run_number": "29",
-  "run_url": "https://github.com/sklinealteza-lab/yabegitulahh/actions/runs/46031539513",
+  "run_number": "30",
+  "run_url": "https://github.com/sklinealteza-lab/yabegitulahh/actions/runs/46264938570",
   "mode": "bersih+win10",
   "xydesk": {
     "host": "ok",
@@ -39,61 +39,19 @@
     "note": "Host siap dipakai klien XyDesk Remote mode Koneksi RDP (Host+Port tunnel). Kunci WinStations\\RDP-Tcp sengaja TIDAK ditulis supaya listener 3389 tidak mati di runner GitHub."
   },
   "akses": {
+    "mode": "tailscale",
     "tailscale": {
       "status": "ok",
       "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
-      "ip": "",
-      "magicdns": "",
-      "hostname": "",
-      "funnel_addr": ""
-    },
-    "mode": "tailscale"
+      "ip": "100.111.152.5",
+      "hostname": "rdpfree-30",
+      "magicdns": "rdpfree-30.tail7700f3.ts.net."
+    }
   },
   "media": {
     "wallpaper": "xyverse_configured_for_user_logon",
-    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
     "microphone": "rdp_capture_enabled",
+    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
     "audio_output": "rdp_playback_enabled"
-  },
-  "samp": {
-    "gta_installed": false,
-    "note": "DirectX legacy diverifikasi x86/x64. GTA SA dan SA-MP dipasang manual dari sumber sah. Game, GPU, dan koneksi server belum diuji.",
-    "directplay": "Enabled",
-    "play_tested": false,
-    "samp_installed": false,
-    "netfx3": "Enabled",
-    "vcredist": "verified_x86_x64_and_2013_x86",
-    "status": "dependencies_ready",
-    "directx": "verified_x86_x64"
-  },
-  "game_environment": {
-    "runner": "windows-2022",
-    "hypervisor_present": true,
-    "os": "Microsoft Windows Server 2022 Datacenter",
-    "play_tested": false,
-    "windows_server": true
-  },
-  "games": {
-    "minecraft_java": {
-      "status": "disabled",
-      "note": "Tidak dipilih"
-    },
-    "minecraft_bedrock": {
-      "status": "disabled",
-      "note": "Tidak dipilih"
-    },
-    "samp": {
-      "note": "DirectX legacy diverifikasi x86/x64. GTA SA dan SA-MP dipasang manual dari sumber sah. Game, GPU, dan koneksi server belum diuji.",
-      "game_dir": null,
-      "gta_installed": false,
-      "status": "dependencies_ready",
-      "samp_installed": false
-    },
-    "roblox": {
-      "status": "disabled",
-      "note": "Tidak dipilih"
-    }
-  },
-  "heartbeat_at": "2026-11-27T22:03:31.9734319Z",
-  "stopped_at": "2026-11-27T22:05:32Z"
+  }
 }
