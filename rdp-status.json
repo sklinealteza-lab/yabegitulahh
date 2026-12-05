@@ -92,5 +92,6 @@
     "runner": "windows-2022",
     "os": "Microsoft Windows Server 2022 Datacenter",
     "hypervisor_present": true
-  }
+  },
+  "heartbeat_at": "2026-12-05T02:55:01.309488Z"
 }
