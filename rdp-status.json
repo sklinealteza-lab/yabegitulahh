@@ -1,25 +1,25 @@
 {
-  "active": false,
-  "hostname": "rdpfree-30",
+  "active": true,
+  "hostname": "rdpfree-31",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Native Windows",
   "hardware": {
     "cpu_threads": 4,
     "ram_gb": 16.0,
-    "disk_free_gb": 76.9
+    "disk_free_gb": 77.0
   },
   "rdp_port": 3389,
   "rdp_user": "xyadmin",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-11-29T12:57:56Z",
-  "expires_at": "2026-11-29T18:52:56Z",
+  "started_at": "2026-12-05T02:48:07Z",
+  "expires_at": "2026-12-05T08:43:07Z",
   "duration_menit": 355,
-  "run_id": "46264938570",
+  "run_id": "47469627565",
   "run_attempt": "1",
-  "run_number": "30",
-  "run_url": "https://github.com/sklinealteza-lab/yabegitulahh/actions/runs/46264938570",
+  "run_number": "31",
+  "run_url": "https://github.com/sklinealteza-lab/yabegitulahh/actions/runs/47469627565",
   "mode": "bersih+win10",
   "xydesk": {
     "host": "ok",
@@ -42,58 +42,16 @@
     "mode": "tailscale",
     "tailscale": {
       "status": "ok",
-      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
-      "ip": "",
-      "magicdns": "",
-      "hostname": "",
-      "funnel_addr": ""
+      "hostname": "rdpfree-31",
+      "ip": "100.95.130.5",
+      "magicdns": "rdpfree-31.tail7700f3.ts.net.",
+      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL."
     }
   },
   "media": {
-    "wallpaper": "xyverse_configured_for_user_logon",
-    "microphone": "rdp_capture_enabled",
     "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
+    "microphone": "rdp_capture_enabled",
+    "wallpaper": "xyverse_configured_for_user_logon",
     "audio_output": "rdp_playback_enabled"
-  },
-  "samp": {
-    "status": "dependencies_ready",
-    "directx": "verified_x86_x64",
-    "play_tested": false,
-    "directplay": "Enabled",
-    "vcredist": "verified_x86_x64_and_2013_x86",
-    "samp_installed": false,
-    "note": "DirectX legacy diverifikasi x86/x64. GTA SA dan SA-MP dipasang manual dari sumber sah. Game, GPU, dan koneksi server belum diuji.",
-    "gta_installed": false,
-    "netfx3": "Enabled"
-  },
-  "games": {
-    "minecraft_bedrock": {
-      "status": "disabled",
-      "note": "Tidak dipilih"
-    },
-    "minecraft_java": {
-      "status": "disabled",
-      "note": "Tidak dipilih"
-    },
-    "roblox": {
-      "status": "disabled",
-      "note": "Tidak dipilih"
-    },
-    "samp": {
-      "note": "DirectX legacy diverifikasi x86/x64. GTA SA dan SA-MP dipasang manual dari sumber sah. Game, GPU, dan koneksi server belum diuji.",
-      "samp_installed": false,
-      "status": "dependencies_ready",
-      "game_dir": null,
-      "gta_installed": false
-    }
-  },
-  "game_environment": {
-    "os": "Microsoft Windows Server 2022 Datacenter",
-    "hypervisor_present": true,
-    "windows_server": true,
-    "runner": "windows-2022",
-    "play_tested": false
-  },
-  "heartbeat_at": "2026-11-29T18:46:05.6728682Z",
-  "stopped_at": "2026-11-29T18:50:58Z"
+  }
 }
