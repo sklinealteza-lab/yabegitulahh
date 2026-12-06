@@ -53,5 +53,44 @@
     "microphone": "rdp_capture_enabled",
     "wallpaper": "xyverse_configured_for_user_logon",
     "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end."
+  },
+  "samp": {
+    "vcredist": "not_requested",
+    "status": "dependencies_failed",
+    "directplay": "not_requested",
+    "play_tested": false,
+    "samp_installed": false,
+    "directx": "verified_x86_x64",
+    "gta_installed": false,
+    "netfx3": "not_requested",
+    "note": "Signature Microsoft tidak valid; installer tidak dijalankan"
+  },
+  "game_environment": {
+    "windows_server": true,
+    "runner": "windows-2022",
+    "os": "Microsoft Windows Server 2022 Datacenter",
+    "hypervisor_present": true,
+    "play_tested": false
+  },
+  "games": {
+    "roblox": {
+      "note": "Tidak dipilih",
+      "status": "disabled"
+    },
+    "samp": {
+      "samp_installed": false,
+      "gta_installed": false,
+      "status": "dependencies_failed",
+      "game_dir": null,
+      "note": "Signature Microsoft tidak valid; installer tidak dijalankan"
+    },
+    "minecraft_bedrock": {
+      "note": "Tidak dipilih",
+      "status": "disabled"
+    },
+    "minecraft_java": {
+      "note": "Tidak dipilih",
+      "status": "disabled"
+    }
   }
 }
