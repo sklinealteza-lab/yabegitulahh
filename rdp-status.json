@@ -1,25 +1,25 @@
 {
-  "active": false,
-  "hostname": "rdpfree-32",
+  "active": true,
+  "hostname": "rdpfree-33",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Native Windows",
   "hardware": {
-    "cpu_threads": 4,
-    "disk_free_gb": 77.0,
-    "ram_gb": 16.0
+    "disk_free_gb": 79.6,
+    "ram_gb": 16.0,
+    "cpu_threads": 4
   },
   "rdp_port": 3389,
   "rdp_user": "xyadmin",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-12-06T14:42:55Z",
-  "expires_at": "2026-12-06T20:37:55Z",
+  "started_at": "2026-12-07T16:35:08Z",
+  "expires_at": "2026-12-07T22:30:08Z",
   "duration_menit": 355,
-  "run_id": "47662470985",
+  "run_id": "47868199863",
   "run_attempt": "1",
-  "run_number": "32",
-  "run_url": "https://github.com/sklinealteza-lab/yabegitulahh/actions/runs/47662470985",
+  "run_number": "33",
+  "run_url": "https://github.com/sklinealteza-lab/yabegitulahh/actions/runs/47868199863",
   "mode": "bersih+win10",
   "xydesk": {
     "host": "ok",
@@ -40,60 +40,18 @@
   },
   "akses": {
     "tailscale": {
-      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
+      "ip": "100.111.228.56",
       "status": "ok",
-      "ip": "",
-      "magicdns": "",
-      "hostname": "",
-      "funnel_addr": ""
+      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
+      "hostname": "rdpfree-33",
+      "magicdns": "rdpfree-33.tail7700f3.ts.net."
     },
     "mode": "tailscale"
   },
   "media": {
-    "audio_output": "rdp_playback_enabled",
+    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
     "microphone": "rdp_capture_enabled",
-    "wallpaper": "xyverse_configured_for_user_logon",
-    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end."
-  },
-  "samp": {
-    "vcredist": "not_requested",
-    "status": "dependencies_failed",
-    "directplay": "not_requested",
-    "play_tested": false,
-    "samp_installed": false,
-    "directx": "verified_x86_x64",
-    "gta_installed": false,
-    "netfx3": "not_requested",
-    "note": "Signature Microsoft tidak valid; installer tidak dijalankan"
-  },
-  "game_environment": {
-    "windows_server": true,
-    "runner": "windows-2022",
-    "os": "Microsoft Windows Server 2022 Datacenter",
-    "hypervisor_present": true,
-    "play_tested": false
-  },
-  "games": {
-    "roblox": {
-      "note": "Tidak dipilih",
-      "status": "disabled"
-    },
-    "samp": {
-      "samp_installed": false,
-      "gta_installed": false,
-      "status": "dependencies_failed",
-      "game_dir": null,
-      "note": "Signature Microsoft tidak valid; installer tidak dijalankan"
-    },
-    "minecraft_bedrock": {
-      "note": "Tidak dipilih",
-      "status": "disabled"
-    },
-    "minecraft_java": {
-      "note": "Tidak dipilih",
-      "status": "disabled"
-    }
-  },
-  "heartbeat_at": "2026-12-06T20:31:56.4754919Z",
-  "stopped_at": "2026-12-06T20:35:56Z"
+    "audio_output": "rdp_playback_enabled",
+    "wallpaper": "xyverse_configured_for_user_logon"
+  }
 }
