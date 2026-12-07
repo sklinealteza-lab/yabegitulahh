@@ -92,5 +92,6 @@
     "hypervisor_present": true,
     "windows_server": true,
     "runner": "windows-2022"
-  }
+  },
+  "heartbeat_at": "2026-12-07T16:41:48.1059126Z"
 }
