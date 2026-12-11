@@ -92,5 +92,6 @@
     "hypervisor_present": true,
     "os": "Microsoft Windows Server 2022 Datacenter",
     "windows_server": true
-  }
+  },
+  "heartbeat_at": "2026-12-11T08:52:52.1458688Z"
 }
