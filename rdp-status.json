@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "hostname": "rdpfree-35",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
@@ -41,11 +41,12 @@
   "akses": {
     "mode": "tailscale",
     "tailscale": {
-      "ip": "100.72.242.22",
-      "hostname": "rdpfree-35",
       "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
       "status": "ok",
-      "magicdns": "rdpfree-35.tail7700f3.ts.net."
+      "ip": "",
+      "magicdns": "",
+      "hostname": "",
+      "funnel_addr": ""
     }
   },
   "media": {
@@ -93,5 +94,6 @@
     "os": "Microsoft Windows Server 2022 Datacenter",
     "windows_server": true
   },
-  "heartbeat_at": "2026-12-11T14:35:38.8249391Z"
+  "heartbeat_at": "2026-12-11T14:35:38.8249391Z",
+  "stopped_at": "2026-12-11T14:39:05Z"
 }
